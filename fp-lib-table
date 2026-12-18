@@ -1,6 +1,7 @@
 (fp_lib_table
-  (version 7)
-  (lib (name "footprints")(type "KiCad")(uri "${KIPRJMOD}/footprints")(options "")(descr ""))
-  (lib (name "Testpoints")(type "KiCad")(uri "${KIPRJMOD}/footprints/Testpoints.pretty")(options "")(descr ""))
-  (lib (name "Mousebites")(type "KiCad")(uri "${KIPRJMOD}/footprints/Mousebites.pretty")(options "")(descr ""))
+	(version 7)
+	(lib (name "footprints") (type "KiCad") (uri "${KIPRJMOD}/footprints") (options "") (descr ""))
+	(lib (name "Testpoints") (type "KiCad") (uri "${KIPRJMOD}/footprints/Testpoints.pretty") (options "") (descr ""))
+	(lib (name "Mousebites") (type "KiCad") (uri "${KIPRJMOD}/footprints/Mousebites.pretty") (options "") (descr ""))
+	(lib (name "Espressif") (type "KiCad") (uri "C:/Projekte/KiCad/BE/LightController2026/footprints/Espressif.pretty") (options "") (descr ""))
 )
