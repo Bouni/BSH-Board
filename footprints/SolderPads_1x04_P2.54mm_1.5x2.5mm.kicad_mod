@@ -1,0 +1,80 @@
+(footprint "SolderPads_1x04_P2.54mm_1.5x2.5mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "4 bare SMD solder pads for wires, 2.54mm pitch, 1.5x2.5mm, no solder paste")
+	(tags "solder pad wire")
+	(property "Reference" "REF**"
+		(at 0 -2.4 0)
+		(layer "F.SilkS")
+		(uuid "452fe0b7-87e2-4d65-9601-a9399d9907a0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SolderPads_1x04_P2.54mm_1.5x2.5mm"
+		(at 0 2.4 0)
+		(layer "F.Fab")
+		(uuid "31e60a98-c501-450b-ba75-e7f28e97ce91")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd exclude_from_pos_files exclude_from_bom)
+	(fp_rect
+		(start -4.81 -1.5)
+		(end 4.81 1.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "cb9c66ef-c225-473f-8f52-d96714d11e7f")
+	)
+	(fp_line
+		(start -4.81 -1.25)
+		(end -4.81 1.25)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0d0aa68f-8939-421d-943a-605cb57dfe5d")
+	)
+	(pad "1" smd roundrect
+		(at -3.81 0)
+		(size 1.5 2.5)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.15)
+		(uuid "b7709791-67ed-4d4c-87e9-dbef3b08171d")
+	)
+	(pad "2" smd roundrect
+		(at -1.27 0)
+		(size 1.5 2.5)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.15)
+		(uuid "9be33c2d-eb0b-4950-85bd-8639adc2f15e")
+	)
+	(pad "3" smd roundrect
+		(at 1.27 0)
+		(size 1.5 2.5)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.15)
+		(uuid "c1faac53-8636-41eb-9478-5157e2631e02")
+	)
+	(pad "4" smd roundrect
+		(at 3.81 0)
+		(size 1.5 2.5)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.15)
+		(uuid "4bb6fffc-35b9-4c6f-8532-bedc9f90bddf")
+	)
+)

@@ -14,8 +14,8 @@ filters:
     regex: MMST3904
     angle: -180 # 270° + -90° = 180°
   - field: Value
-    regex: AP63203WU
-    angle: -90 # 90° + -90° = 0°
+    regex: TPS54202DDCR
+    angle: -90 # 180° + -90° = 90°, carried over from AP63203WU, verify in JLC preview
 import:
 - file: JLCPCB
   definitions:
