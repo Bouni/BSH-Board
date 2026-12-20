@@ -6702,12 +6702,6 @@
 		(uuid "6d59356e-a9fe-41d3-842b-1966b3f35d03")
 	)
 	(junction
-		(at 156.21 74.93)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "72801574-cb68-4136-ac47-27214b153bd5")
-	)
-	(junction
 		(at 67.31 39.37)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -6832,12 +6826,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f8ca7ec2-2f7a-4e9c-9000-d336e3265fe9")
-	)
-	(junction
-		(at 156.21 107.95)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f92b37f7-16bb-4eb9-be18-0735655586a2")
 	)
 	(wire
 		(pts
@@ -7158,16 +7146,6 @@
 			(type default)
 		)
 		(uuid "2a895873-0217-4c52-a949-9ad5e80e4a4a")
-	)
-	(wire
-		(pts
-			(xy 156.21 107.95) (xy 158.75 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2c9b8031-89b3-4dc6-bd7a-fdb1f92f6d74")
 	)
 	(wire
 		(pts
@@ -7741,7 +7719,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 74.93) (xy 158.75 74.93)
+			(xy 151.13 74.93) (xy 158.75 74.93)
 		)
 		(stroke
 			(width 0)
@@ -8121,7 +8099,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 107.95) (xy 156.21 107.95)
+			(xy 142.24 107.95) (xy 158.75 107.95)
 		)
 		(stroke
 			(width 0)
@@ -8558,16 +8536,6 @@
 			(type default)
 		)
 		(uuid "e971e7ec-a976-41f2-a01d-46ff26e538ed")
-	)
-	(wire
-		(pts
-			(xy 151.13 74.93) (xy 156.21 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ea347e7c-d22d-429c-9bee-1c89a4dc6027")
 	)
 	(wire
 		(pts
@@ -10707,83 +10675,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 229.87 63.5 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "27a56c8d-0b71-453d-adb9-aecb7ab615b4")
-		(property "Reference" "TP8"
-			(at 223.774 63.5 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 226.568 60.96 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Testpoints:TestPoint_Pad_D1.0mm"
-			(at 229.87 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 229.87 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 229.87 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4e394433-e3c6-48d4-a65b-940825d1765e")
-		)
-		(instances
-			(project "BSH-Board"
-				(path "/a694a5cb-1269-46af-95fb-e7b464b1f747"
-					(reference "TP8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_Small")
 		(at 67.31 44.45 0)
 		(mirror x)
@@ -11387,83 +11278,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 156.21 74.93 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "41e63fc7-0abd-4b92-95af-265a584ae4d5")
-		(property "Reference" "TP3"
-			(at 156.21 68.834 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 158.75 71.628 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Testpoints:TestPoint_Pad_D1.0mm"
-			(at 161.29 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 161.29 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 156.21 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "95871286-5ac5-4e8d-8556-0c9895f3039c")
-		)
-		(instances
-			(project "BSH-Board"
-				(path "/a694a5cb-1269-46af-95fb-e7b464b1f747"
-					(reference "TP3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_Small")
 		(at 71.12 74.93 270)
 		(mirror x)
@@ -11901,7 +11715,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMF15A"
+		(property "Value" "H15VHD3U"
 			(at 26.67 52.07 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11912,7 +11726,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SMF"
+		(property "Footprint" "Diode_SMD:D_SOD-323"
 			(at 24.13 46.355 0)
 			(hide yes)
 			(show_name no)
@@ -11923,7 +11737,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.vishay.com/doc?85881"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/f3cf99d0f06ec6ac08094a34ab5c1362.pdf?productCode=C20615812"
 			(at 24.13 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -11934,7 +11748,7 @@
 				)
 			)
 		)
-		(property "Description" "200W unidirectional TVS, 15V standoff, 24.4V clamp, SOD-123FL"
+		(property "Description" "Unidirectional TVS, 15V standoff, 26V max clamp@40A 8/20us, SOD-323"
 			(at 24.13 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -11945,7 +11759,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C19077509"
+		(property "LCSC" "C20615812"
 			(at 24.13 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -13985,7 +13799,7 @@
 				)
 			)
 		)
-		(property "Value" "DSL34"
+		(property "Value" "MS2A40LWS"
 			(at 194.31 153.67 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13995,7 +13809,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SMF"
+		(property "Footprint" "Diode_SMD:D_SOD-323"
 			(at 195.58 153.035 0)
 			(hide yes)
 			(show_name no)
@@ -14006,7 +13820,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/1a31634566331a80e41fa9c36842a4e5.pdf?productCode=C22466347"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/c3c860f93d9b6ddf5d3a4d6427edcac9.pdf?productCode=C7380001"
 			(at 195.58 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -14017,7 +13831,7 @@
 				)
 			)
 		)
-		(property "Description" "40V 3A low VF Schottky rectifier, 450mV@3A, SOD-123FL"
+		(property "Description" "40V 2A low VF Schottky diode, 420mV max@1A, SOD-323"
 			(at 195.58 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -14028,7 +13842,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22466347"
+		(property "LCSC" "C7380001"
 			(at 195.58 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -14039,7 +13853,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Name" "hongjiacheng"
+		(property "Manufacturer_Name" "MSKSEMI"
 			(at 195.58 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -14050,7 +13864,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "DSL34"
+		(property "Manufacturer_Part_Number" "MS2A40LWS"
 			(at 195.58 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -15681,83 +15495,6 @@
 			(project "BSH-Board"
 				(path "/a694a5cb-1269-46af-95fb-e7b464b1f747"
 					(reference "#PWR0135")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 156.21 107.95 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a7035dd1-6b44-4973-b818-cfa9dac0b9e9")
-		(property "Reference" "TP4"
-			(at 156.21 101.854 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 158.75 104.648 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Testpoints:TestPoint_Pad_D1.0mm"
-			(at 161.29 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 161.29 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 156.21 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d58863f8-5644-46ea-88f9-8ca8e9682db5")
-		)
-		(instances
-			(project "BSH-Board"
-				(path "/a694a5cb-1269-46af-95fb-e7b464b1f747"
-					(reference "TP4")
 					(unit 1)
 				)
 			)
@@ -19586,83 +19323,6 @@
 			(project "BSH-Board"
 				(path "/a694a5cb-1269-46af-95fb-e7b464b1f747"
 					(reference "U7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 229.87 60.96 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f9673e99-6c9b-4235-a41b-0d6641378355")
-		(property "Reference" "TP7"
-			(at 223.774 60.96 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 226.568 58.42 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Testpoints:TestPoint_Pad_D1.0mm"
-			(at 229.87 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 229.87 55.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 229.87 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "41ac55eb-e60c-442f-b882-4086a53613d3")
-		)
-		(instances
-			(project "BSH-Board"
-				(path "/a694a5cb-1269-46af-95fb-e7b464b1f747"
-					(reference "TP7")
 					(unit 1)
 				)
 			)

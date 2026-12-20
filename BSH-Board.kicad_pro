@@ -28,15 +28,15 @@
         },
         "fab_line_width": 0.1,
         "fab_text_italic": false,
-        "fab_text_size_h": 1.0,
-        "fab_text_size_v": 1.0,
-        "fab_text_thickness": 0.15,
+        "fab_text_size_h": 0.6,
+        "fab_text_size_v": 0.6,
+        "fab_text_thickness": 0.1,
         "fab_text_upright": false,
         "other_line_width": 0.1,
         "other_text_italic": false,
-        "other_text_size_h": 1.0,
-        "other_text_size_v": 1.0,
-        "other_text_thickness": 0.15,
+        "other_text_size_h": 0.6,
+        "other_text_size_v": 0.6,
+        "other_text_thickness": 0.1,
         "other_text_upright": false,
         "pads": {
           "drill": 0.0,
@@ -45,8 +45,8 @@
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
-        "silk_text_size_h": 1.0,
-        "silk_text_size_v": 1.0,
+        "silk_text_size_h": 0.6,
+        "silk_text_size_v": 0.6,
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
@@ -78,11 +78,11 @@
       ],
       "drc_exclusions": [
         [
-          "courtyards_overlap|121295000|83005000|b1239d1a-5b1c-487b-b224-c0befced9f5f|b53ecc33-0ff9-4d76-941e-72b839f12866",
+          "starved_thermal|115600000|81675000|9732f7f3-dfe0-4698-b4b1-b5afaf876570|f8edef88-9b44-4c04-a21a-4b902c618b5a|F.Cu",
           ""
         ],
         [
-          "courtyards_overlap|125995000|83005000|7511a018-3c9f-4547-8bf6-367f1fb2acae|b53ecc33-0ff9-4d76-941e-72b839f12866",
+          "starved_thermal|119190000|74100000|ae4277fd-c744-4792-8906-7aa639d9d763|b08abf4c-f37e-4809-acdb-80cf2c37fdfc|F.Cu",
           ""
         ]
       ],
